@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://poohbear2.github.io/pushup-alarm/sitemap.xml

@@ -63,3 +63,15 @@ footer a { color: var(--accent); text-decoration: none; }
   background: var(--accent); color: #fff !important; text-decoration: none; font-weight: 600;
 }
 .btn.secondary { background: var(--card); color: var(--fg) !important; border: 1px solid var(--rule); }
+
+/* Landing page additions: FAQ + fine print */
+.fine { font-size: 0.85rem; opacity: 0.7; margin-top: -0.5rem; }
+.faq { margin-top: 2.5rem; }
+.faq h2 { margin-bottom: 0.75rem; }
+.faq details { border-top: 1px solid rgba(127,127,127,0.25); padding: 0.75rem 0; }
+.faq details:last-of-type { border-bottom: 1px solid rgba(127,127,127,0.25); }
+.faq summary { cursor: pointer; font-weight: 600; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "+ "; opacity: 0.6; }
+.faq details[open] summary::before { content: "– "; }
+.faq p { margin: 0.5rem 0 0; }
