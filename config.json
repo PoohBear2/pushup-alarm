@@ -1,0 +1,19 @@
+{
+  "_comment": "Wakeout remote config. Edit + push; the app fetches this on every launch and applies it without an update. Keys not present keep the app's built-in default. Testimonials must be real App Store reviews.",
+
+  "freeAlarmLimit": 2,
+  "onboardingQuizEnabled": true,
+  "onboardingPaywallBeforePermissions": true,
+  "paywallShowTimeline": true,
+  "paywallShowSocialProof": true,
+  "paywallOutcomeFeatures": true,
+  "exitIntentEnabled": true,
+  "dismissalsBeforeMonthlyDefault": 2,
+  "onboardingOfferMinutes": 15,
+
+  "socialProofHeadline": "",
+  "testimonials": [],
+  "urgencyLine": "",
+
+  "experiments": {}
+}
